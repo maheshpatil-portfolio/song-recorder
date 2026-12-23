@@ -11,8 +11,10 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **Find a karaoke track.** Type a song name, or paste a YouTube link. The lyrics video plays right on the page. You can also use a music file from your computer.
 - **Hear yourself with studio effects.** Twelve voice sounds: Studio, Natural, Warm, Bright, Pop, Film, Ghazal, Bhajan, Stage, Echo, Dreamy and Radio, with knobs for reverb, echo, clarity and pitch fix, and a boost button when you need more volume. Switch between them while your recording plays.
 - **Feels alive.** Smooth animations and soft button sounds tuned to your Sa. The sounds are always silent while you record or listen, and you can turn them off.
-- **Waves that follow the song.** With your own music file, the waves move with the real sound. With a YouTube song, tap along with the beat and they lock to it.
-- **See your sur in Sargam.** Sa Re Ga Ma, with komal and tivra swaras, moves across the screen as a line while you sing and shows if you are in tune. Press **Sing my Sa** to set your own Sa, or pick it from C to B.
+- **See when you are ready.** Each section has an icon that lights up when your song, your microphone and your recording are ready.
+- **See your sur on the Swara Wheel.** The twelve swaras sit in a circle, with komal and tivra marked. The one you sing lights up green when you are in tune and amber when you are a little off. Press **Sing my Sa** to set your own Sa, or pick it from C to B. You can also switch to a line view.
+- **Hear any swara.** When nothing is playing, press a swara on the wheel to hear its note.
+- **Get a result after each take:** how much was in tune, your longest note and your best swara.
 - **Or see yourself.** Switch to your camera and sing beside the lyrics. It is only a mirror, and it is never recorded.
 - **Remove room noise** such as a fan, AC or hiss with one switch.
 - **Check your mic** and get advice in plain words.
@@ -31,7 +33,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 
 - **Private:** your recordings and music stay in your own browser and are not uploaded. The camera picture is not saved or sent anywhere.
 - **YouTube music cannot be saved,** so those songs save your voice only. To save voice and music together, sing with a music file from your computer. Some video owners do not allow playback outside YouTube.
-- **The Sargam view** shows if you are exactly on a swara. It cannot tell if it is the right swara for the song.
+- **The Swara Wheel and the result** show if you are exactly on a swara. It cannot tell if it is the right swara for the song.
 - **No delay in your headphones:** if your audio interface has Direct Monitor, turn it on and tick that option under **More sound controls**.
 - Pitch fix and room echo removal work on your recording, not in your headphones while you sing.
 - Recordings live in browser storage, so save your song before you clear your browser data.
