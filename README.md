@@ -1,47 +1,43 @@
-# Song recorder
+# CurioNova Muzic
 
-Sing with live effects, record takes, mix and save your song, all in the browser. Free, with nothing to install and no sign-up.
+Sing karaoke, hear your voice with studio effects, record it and save it, all in the browser. Free, with nothing to install and no sign-up.
 
 ### ▶ [Try it now](https://maheshpatil-portfolio.github.io/song-recorder/)
 
-![Song recorder screenshot](screenshot.jpg)
+![CurioNova Muzic screenshot](screenshot.jpg)
 
 ## What it does
 
-- **Sing live with effects.** Hear yourself in your headphones with clarity, reverb and echo. Presets: Natural, Crisp studio, Big stage, Echo and Dreamy.
-- **Sing along** with your own music file or a YouTube karaoke video. Search by song name, then drag the video in.
-- **Check your mic** in 13 seconds. It tells you in plain words if the gain, noise, hum or tone needs fixing.
-- **Record takes** and keep the best one, or stack them for harmonies. Your voice is recorded clean, so you can change the effects later.
-- **Build a best take.** Sing the song a few times, then pick the best take for each line.
-- **Fix the pitch gently** with one knob. Vibrato and slides are kept.
-- **Polish your voice** with noise removal, automatic tone correction, steady loudness, a doubler, less room echo, and softer breaths, pops and "s" sounds.
-- **Save** a mastered song as a 320 kbps MP3 or a 24-bit WAV, or save the voice only.
-- **Read your lyrics** on the same page while you sing.
+- **Find a karaoke track.** Type a song name, or paste a YouTube link. The lyrics video plays right on the page. You can also use a music file from your computer.
+- **Hear yourself with effects.** Five voice sounds: Natural, Studio, Stage, Echo and Dreamy, with knobs for reverb, echo, clarity and pitch fix.
+- **See your sur in Sargam.** Sa Re Ga Ma, with komal and tivra swaras, moves across the screen as a line while you sing and shows if you are in tune. Press **Sing my Sa** to set your own Sa, or pick it from Safed 1 to Kali 5.
+- **Or see yourself.** Switch to your camera and sing beside the lyrics. It is only a mirror, and it is never recorded.
+- **Remove room noise** such as a fan, AC or hiss with one switch.
+- **Check your mic** and get advice in plain words.
+- **Record takes** and keep the best one, or combine the best lines from several.
+- **Save** as MP3 or WAV: your voice with effects, your plain voice, or your voice mixed with your own music file.
 
 ## How to use it
 
 1. Open the page in Chrome on a computer and put on headphones. Wired is best, because Bluetooth adds delay.
-2. Press **Turn on microphone** and allow access. Pick your mic from the list if you have more than one.
-3. Press **Mic check** and follow its advice.
-4. Press **Add your music**, or type a song name and press **Search YouTube**.
-5. Turn on **Sing live** to hear your voice with effects.
-6. Press **Record**, sing, then save your song at the bottom of the page.
-
-Shortcuts: `Space` plays and stops, `R` records.
+2. **Choose your song.** Type a name and press **Find karaoke**, or paste a YouTube link.
+3. **Set your voice.** Turn on **Microphone**, allow access, then turn on **Hear myself**.
+4. Press **Record** and sing. Press **Stop** when you finish.
+5. **Listen and save** your song at the bottom of the page.
 
 ## Good to know
 
-- **Private:** your recordings, music and lyrics stay in your own browser and are not uploaded.
-- **YouTube** is contacted only when you search for a video, load one, or have recent songs showing.
-- **No delay in your headphones:** if your audio interface has Direct Monitor, turn it on and tick **Zero delay**.
-- Pitch fix, Less room and breath control work on recordings, not on the live voice.
-- YouTube music plays for singing along but is not part of the saved file. Some video owners do not allow playback outside YouTube.
-- Recordings live in browser storage, so save your song when you finish.
-- If your live voice crackles, turn off **Fastest live voice**.
+- **Private:** your recordings and music stay in your own browser and are not uploaded. The camera picture is not saved or sent anywhere.
+- **YouTube music cannot be saved,** so those songs save your voice only. To save voice and music together, sing with a music file from your computer. Some video owners do not allow playback outside YouTube.
+- **The Sargam view** shows if you are exactly on a swara. It cannot tell if it is the right swara for the song.
+- **No delay in your headphones:** if your audio interface has Direct Monitor, turn it on and tick that option under **More sound controls**.
+- Pitch fix and room echo removal work on your recording, not in your headphones while you sing.
+- Recordings live in browser storage, so save your song before you clear your browser data.
+- If the sound crackles, turn off **Fastest headphones sound**.
 
 ## How it is built
 
-One HTML file using the Web Audio API, with no build step. MP3 export uses [lamejs](https://github.com/zhuker/lamejs). To run it on your computer:
+One HTML file using the Web Audio API, with no build step. Fonts come from Google Fonts, and MP3 export uses [lamejs](https://github.com/zhuker/lamejs). To run it on your computer:
 
 ```bash
 python3 -m http.server 8765
