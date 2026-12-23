@@ -9,8 +9,8 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 ## What it does
 
 - **Find a karaoke track.** Type a song name, or paste a YouTube link. The lyrics video plays right on the page. You can also use a music file from your computer.
-- **Hear yourself with effects.** Five voice sounds: Natural, Studio, Stage, Echo and Dreamy, with knobs for reverb, echo, clarity and pitch fix.
-- **See your sur in Sargam.** Sa Re Ga Ma, with komal and tivra swaras, moves across the screen as a line while you sing and shows if you are in tune. Press **Sing my Sa** to set your own Sa, or pick it from Safed 1 to Kali 5.
+- **Hear yourself with studio effects.** Twelve voice sounds: Studio, Natural, Warm, Bright, Pop, Film, Ghazal, Bhajan, Stage, Echo, Dreamy and Radio, with knobs for reverb, echo, clarity and pitch fix. Switch between them while your recording plays.
+- **See your sur in Sargam.** Sa Re Ga Ma, with komal and tivra swaras, moves across the screen as a line while you sing and shows if you are in tune. Press **Sing my Sa** to set your own Sa, or pick it from C to B.
 - **Or see yourself.** Switch to your camera and sing beside the lyrics. It is only a mirror, and it is never recorded.
 - **Remove room noise** such as a fan, AC or hiss with one switch.
 - **Check your mic** and get advice in plain words.
