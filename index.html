@@ -265,7 +265,7 @@ let lame;const getLame=()=>lame||=new Promise((r,j)=>{const s=el('script',{src:'
 async function mp3(L,R,rate,tick){const l=await getLame(),en=new l.Mp3Encoder(2,rate,320),N=1152,out=[],q=a=>{const o=new Int16Array(a.length);for(let i=0;i<a.length;i++)o[i]=Math.max(-1,Math.min(1,a[i]))*32767;return o};let t=performance.now();
  for(let i=0;i<L.length;i+=N){const d=en.encodeBuffer(q(L.subarray(i,i+N)),q(R.subarray(i,i+N)));if(d.length)out.push(new Uint8Array(d));if(performance.now()-t>40){tick(i/L.length);await new Promise(r=>setTimeout(r));t=performance.now()}}
  const d=en.flush();if(d.length)out.push(new Uint8Array(d));return new Blob(out,{type:'audio/mpeg'})}
-async function mix(voiceOnly){const c=new OfflineAudioContext(2,Math.ceil((end()+(on().length?2.5:0))*48000),48000);if(music&&!voiceOnly){const s=c.createBufferSource(),m=c.createGain();s.buffer=music.buf;m.gain.value=S.mv/100;s.connect(m).connect(c.destination);s.start(0)}
+async function mix(voiceOnly){const c=new OfflineAudioContext(2,Math.ceil(((voiceOnly?Math.max(...on().map(t=>at(t)+t.dur)):end())+(on().length?2.5:0))*48000),48000);if(music&&!voiceOnly){const s=c.createBufferSource(),m=c.createGain();s.buffer=music.buf;m.gain.value=S.mv/100;s.connect(m).connect(c.destination);s.start(0)}
  if(on().length)voices(c,voiceChain(c,c.destination),0,0);const b=await c.startRendering(),L=b.getChannelData(0),R=b.getChannelData(1);if(S.master&&!voiceOnly){master(L,R,48000);return[L,R]}
  let m=0;for(const a of[L,R])for(const v of a){const x=Math.abs(v);if(x>m)m=x}if(m){const k=.89/m;for(const a of[L,R])for(let i=0;i<a.length;i++)a[i]*=k}return[L,R]}
 function lufs(L,R){ /* ITU-R BS.1770 loudness at 48 kHz */
