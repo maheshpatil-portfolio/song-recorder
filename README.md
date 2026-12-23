@@ -9,8 +9,9 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 ## What it does
 
 - **Find a karaoke track.** Type a song name, or paste a YouTube link. The lyrics video plays right on the page. You can also use a music file from your computer.
-- **Hear yourself with studio effects.** Twelve voice sounds: Studio, Natural, Warm, Bright, Pop, Film, Ghazal, Bhajan, Stage, Echo, Dreamy and Radio, with knobs for reverb, echo, clarity and pitch fix. Switch between them while your recording plays.
+- **Hear yourself with studio effects.** Twelve voice sounds: Studio, Natural, Warm, Bright, Pop, Film, Ghazal, Bhajan, Stage, Echo, Dreamy and Radio, with knobs for reverb, echo, clarity and pitch fix, and a boost button when you need more volume. Switch between them while your recording plays.
 - **Feels alive.** Smooth animations and soft button sounds tuned to your Sa. The sounds are always silent while you record or listen, and you can turn them off.
+- **Waves that follow the song.** With your own music file, the waves move with the real sound. With a YouTube song, tap along with the beat and they lock to it.
 - **See your sur in Sargam.** Sa Re Ga Ma, with komal and tivra swaras, moves across the screen as a line while you sing and shows if you are in tune. Press **Sing my Sa** to set your own Sa, or pick it from C to B.
 - **Or see yourself.** Switch to your camera and sing beside the lyrics. It is only a mirror, and it is never recorded.
 - **Remove room noise** such as a fan, AC or hiss with one switch.
@@ -36,9 +37,13 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - Recordings live in browser storage, so save your song before you clear your browser data.
 - If the sound crackles, turn off **Fastest headphones sound**.
 
+## Terms and privacy
+
+Please read the [terms of use](https://maheshpatil-portfolio.github.io/song-recorder/terms.html) and the [privacy policy](https://maheshpatil-portfolio.github.io/song-recorder/privacy.html). Use only music you have the right to use, and check a track's licence before you post a song in public. YouTube videos follow the [YouTube Terms of Service](https://www.youtube.com/t/terms).
+
 ## How it is built
 
-One HTML file using the Web Audio API, with no build step. Fonts come from Google Fonts, and MP3 export uses [lamejs](https://github.com/zhuker/lamejs). To run it on your computer:
+Plain HTML using the Web Audio API, with no build step. The fonts and the MP3 maker are kept in this repository, so only YouTube is loaded from outside. To run it on your computer:
 
 ```bash
 python3 -m http.server 8765
@@ -48,4 +53,6 @@ Then open `http://localhost:8765`.
 
 ## Licence
 
-[MIT](LICENSE). If you find it useful, a star helps other people find it.
+The app's own code is under the [MIT](LICENSE) licence. MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The licence texts are in the `lib` and `fonts` folders.
+
+If you find it useful, a star helps other people find it.
