@@ -65,8 +65,8 @@ Then open `http://localhost:8765`.
 
 ## Licence
 
-The app's own code is under the [MIT](LICENSE) licence. MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The Beauty look uses [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google to find the face, under the Apache 2.0 licence. In our copy, usage reporting to Google is switched off and one file is compressed. The licence texts are in the `lib`, `fonts` and `face` folders.
+The app's own code is © 2026 Mahesh Patil — all rights reserved. It is shared so you can see it and run it on your own computer, but please do not copy, reuse or re-host it. See [LICENSE](LICENSE). MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The Beauty look uses [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google to find the face, under the Apache 2.0 licence. In our copy, usage reporting to Google is switched off and one file is compressed. The licence texts are in the `lib`, `fonts` and `face` folders.
 
-The tanpura strings are by [luckylittleraven](https://freesound.org/people/luckylittleraven/) and the harmonium is by [donyaquick](https://freesound.org/s/330410/), both free to use (CC0) on Freesound. The music and the singer's voice in the library song "Tere Charanon Mein" were made with AI music tools. Its song files are not covered by the MIT licence.
+The tanpura strings are by [luckylittleraven](https://freesound.org/people/luckylittleraven/) and the harmonium is by [donyaquick](https://freesound.org/s/330410/), both free to use (CC0) on Freesound. The music and the singer's voice in the library song "Tere Charanon Mein" were made with AI music tools. Its song files are not free to use either.
 
 If you find it useful, a star helps other people find it.
