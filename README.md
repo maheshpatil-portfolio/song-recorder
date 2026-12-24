@@ -1,6 +1,6 @@
 # CurioNova Muzic
 
-Sing karaoke, hear your voice with studio effects, record it and save it, all in the browser. Free, with nothing to install and no sign-up.
+Sing karaoke, hear your voice with studio effects, record it and save it, all in the browser. Free, with nothing to install. You sign in with your Google account.
 
 ### ▶ [Try it now](https://maheshpatil-portfolio.github.io/song-recorder/)
 
@@ -34,7 +34,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 
 ## Good to know
 
-- **Private:** your recordings and music stay in your own browser and are not uploaded. The camera picture is not saved or sent anywhere, and the Beauty look finds your face on your own device.
+- **Private:** your recordings and music stay in your own browser and are not uploaded. Signing in shares your name, email and profile picture link, and you can delete your account at any time. The camera picture is not saved or sent anywhere, and the Beauty look finds your face on your own device.
 - **YouTube music cannot be saved,** so those songs save your voice only. To save voice and music together, sing with a music file from your computer. Some video owners do not allow playback outside YouTube.
 - **The Swara Wheel and the result** show if you are exactly on a swara. It cannot tell if it is the right swara for the song.
 - **No delay in your headphones:** if your audio interface has Direct Monitor, turn it on and tick that option under **More sound controls**.
