@@ -15,10 +15,13 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **See your sur on the Swara Wheel.** The twelve swaras sit in a circle, with komal and tivra marked. The one you sing lights up green when you are in tune and amber when you are a little off. Press **Sing my Sa** to set your own Sa, or pick it from C to B. You can also switch to a line view.
 - **Hear any swara.** When nothing is playing, press a swara on the wheel to hear its note.
 - **Get a result after each take:** how much was in tune, your longest note and your best swara.
-- **Or see yourself.** Switch to your camera and sing beside the lyrics. It is only a mirror, and it is never recorded.
+- **Or see yourself.** Switch to your camera and sing beside the lyrics. It is only a mirror, and it is never recorded. Press **Looks** for Glow, Bright, Golden, Film, Stage, Mono or **Beauty**, which softens skin while keeping its texture and has a strength slider. It does not reshape your face or lighten your skin.
 - **Remove room noise** such as a fan, AC or hiss with one switch.
 - **Check your mic** and get advice in plain words.
 - **Record takes** and keep the best one, or combine the best lines from several.
+- **Sing one part again.** Drag across the song to choose a part and press **Record this part**. The music starts 3 seconds early and recording stops by itself. The rest of your singing stays.
+- **Edit on the timeline.** Press it to play from any spot. Split, trim, move, delete, or make a piece louder or softer, with undo and zoom. Your original recordings are never cut.
+- **Listen to any part.** Press anywhere on a recording's wave to hear your voice with the video from that moment.
 - **Save** as MP3 or WAV: your voice with effects, your plain voice, or your voice mixed with your own music file.
 
 ## How to use it
@@ -31,12 +34,13 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 
 ## Good to know
 
-- **Private:** your recordings and music stay in your own browser and are not uploaded. The camera picture is not saved or sent anywhere.
+- **Private:** your recordings and music stay in your own browser and are not uploaded. The camera picture is not saved or sent anywhere, and the Beauty look finds your face on your own device.
 - **YouTube music cannot be saved,** so those songs save your voice only. To save voice and music together, sing with a music file from your computer. Some video owners do not allow playback outside YouTube.
 - **The Swara Wheel and the result** show if you are exactly on a swara. It cannot tell if it is the right swara for the song.
 - **No delay in your headphones:** if your audio interface has Direct Monitor, turn it on and tick that option under **More sound controls**.
 - Pitch fix and room echo removal work on your recording, not in your headphones while you sing.
 - Recordings live in browser storage, so save your song before you clear your browser data.
+- The first time you choose **Beauty**, it loads about 8 MB.
 - If the sound crackles, turn off **Fastest headphones sound**.
 
 ## Terms and privacy
@@ -45,7 +49,7 @@ Please read the [terms of use](https://maheshpatil-portfolio.github.io/song-reco
 
 ## How it is built
 
-Plain HTML using the Web Audio API, with no build step. The fonts and the MP3 maker are kept in this repository, so only YouTube is loaded from outside. To run it on your computer:
+Plain HTML using the Web Audio API, with no build step. The fonts, the MP3 maker and the face finder are kept in this repository, so only YouTube is loaded from outside. To run it on your computer:
 
 ```bash
 python3 -m http.server 8765
@@ -55,6 +59,6 @@ Then open `http://localhost:8765`.
 
 ## Licence
 
-The app's own code is under the [MIT](LICENSE) licence. MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The licence texts are in the `lib` and `fonts` folders.
+The app's own code is under the [MIT](LICENSE) licence. MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The Beauty look uses [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google to find the face, under the Apache 2.0 licence. In our copy, usage reporting to Google is switched off and one file is compressed. The licence texts are in the `lib`, `fonts` and `face` folders.
 
 If you find it useful, a star helps other people find it.
