@@ -12,7 +12,8 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 
 ### Learn
 
-- **Eight lessons, step by step.** Find your Sa, hold it, Sa and Pa, five steps, all seven swaras, alankar, singing with taal, and your first raag, Bhupali. Hear it, sing it, and the app tells you what to change. Your progress is kept.
+- **Foundation, eight lessons.** Find your Sa, hold it, Sa and Pa, five steps, all seven swaras, alankar, singing with taal, and your first raag, Bhupali. Hear it, sing it, and the app tells you what to change. Your progress is kept.
+- **Beginner 1, eighteen more lessons.** Alankars, clapping Dadra and Teentaal, komal Ga and komal Ni, the raags Bhupali, Durga, Khamaj, Des, Kafi, Bhimpalasi and Bageshri, a name-the-raag ear test, and a five-part level test.
 - **A teacher who speaks.** Short Hindi guidance before you sing and after a mistake. It is Mahesh's own voice, made with AI, and you can turn it off.
 - **Practise with a real harmonium and tabla.** The tabla plays Teentaal, Keherwa or Dadra at the speed you choose.
 
