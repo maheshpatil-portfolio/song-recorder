@@ -39,7 +39,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **The Swara Wheel and the result** show if you are exactly on a swara. It cannot tell if it is the right swara for the song.
 - **No delay in your headphones:** if your audio interface has Direct Monitor, turn it on and tick that option under **More sound controls**.
 - Pitch fix and room echo removal work on your recording, not in your headphones while you sing.
-- Recordings live in browser storage, so save your song before you clear your browser data.
+- The app opens with an empty timeline each time. Your earlier recordings stay in browser storage, and **Bring back earlier recordings** loads them again. Save your song before you clear your browser data.
 - The first time you choose **Beauty**, it loads about 8 MB.
 - If the sound crackles, turn off **Fastest headphones sound**.
 

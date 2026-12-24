@@ -338,7 +338,7 @@ i.lNone{background:linear-gradient(135deg,#8d8d97,#55555f)}.lkb i.lGlow{backgrou
  <div style="--c:var(--voice)"><div class="hb"><b class="ic i-mic">My voice</b><button id="vvb" class="bst ic i-bolt" aria-pressed="false" aria-label="Boost my voice" title="Boost"></button></div><label class="vol"><span><output></output></span><input type="range" id="vv" max="100" aria-label="My voice volume"></label></div></div>
  <div id="line"><canvas id="wave" tabindex="0" role="slider" aria-label="Song position" aria-valuemin="0"></canvas><div id="tlb" role="toolbar" aria-label="Edit" hidden></div></div></div>
 <section class="card" id="c3"><h2><i class="hi i-save" aria-hidden="true"></i>Listen and save</h2>
- <div><div id="takes"></div><button id="btb" class="ic i-mix" hidden>Combine my best lines</button><details id="gone" hidden><summary>Removed recordings</summary><div id="glist"></div></details></div>
+ <div><div id="takes"></div><button id="btb" class="ic i-mix" hidden>Combine my best lines</button><button id="prv" class="txt ic i-back" hidden>Bring back earlier recordings</button><details id="gone" hidden><summary>Removed recordings</summary><div id="glist"></div></details></div>
  <div class="save"><label>Song name<input id="name" type="text" maxlength="80"></label>
   <label id="wl">What to save<select id="what"><option value="all">Voice and music</option><option value="voice">Voice only</option><option value="plain">Plain voice, no effects</option></select></label>
   <label>File type<select id="fmt"><option value="mp3">MP3, easy to share</option><option value="wav">WAV in a zip, full quality</option></select></label>
@@ -601,7 +601,7 @@ function finish(){const r=recd,rp=recPart;recd=null;recPart=null;const last=r.c.
  const pcm=new Float32Array(last[0]+last[1].length);for(const[f,d]of r.c){if(f>=0)pcm.set(d,f);else if(f+d.length>0)pcm.set(d.subarray(-f),0)}
  const no=1+Math.max(0,...takes.map(t=>+(/^Take (\d+)$/.exec(t.name)||[])[1]||0));
  const t=prep({id:Date.now(),name:'Take '+no,start:p0,lat:(ctx.outputLatency||ctx.baseLatency||0)+mic_lat(),rate:ctx.sampleRate,on:true,gone:false,pcm});
- const hb=snapS();place(t,rp?[{a:Math.max(0,rp.a-at(t)),b:Math.min(t.dur,rp.b-at(t)),d:0,g:1}]:whole(t));takes.push(t);hist.push(hb);fut=[];sel=null;saved(hb);cursor=mark=rp?rp.a:Math.max(0,p0-.1);if(t.top>=.003)showRes(t);if(comp.on)joinTake(t);list();size();hush();if(t.top>=.003){[0,4,7,12].forEach((n,i)=>sfx(root()+n,i*.085,.045,.7));mv(document.querySelector('#takes .take.on'),[{transform:'translateX(-26px)',opacity:0},{transform:'none',opacity:1}],480)}const cb=$('cam').getBoundingClientRect();if(vshow!=='voice'||t.top<.003||cb.top<0||cb.bottom>innerHeight)$('c3').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+ const hb=snapS();place(t,rp?[{a:Math.max(0,rp.a-at(t)),b:Math.min(t.dur,rp.b-at(t)),d:0,g:1}]:whole(t));takes.push(t);hist.push(hb);fut=[];sel=null;saved(hb);cursor=mark=rp?rp.a:Math.max(0,p0-.1);if(t.top>=.003)showRes(t);if(comp.on)joinTake(t);else if(takes.length===1)saveComp();list();size();hush();if(t.top>=.003){[0,4,7,12].forEach((n,i)=>sfx(root()+n,i*.085,.045,.7));mv(document.querySelector('#takes .take.on'),[{transform:'translateX(-26px)',opacity:0},{transform:'none',opacity:1}],480)}const cb=$('cam').getBoundingClientRect();if(vshow!=='voice'||t.top<.003||cb.top<0||cb.bottom>innerHeight)$('c3').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
  t.top<.003?say(t.name+' is almost silent. Check that the right microphone is chosen in Set your voice.',true):say(comp.on?t.name+' is saved. Choose its best lines below.':t.name+(rp?' is in your part. Press Play to hear it, or Record to try again.':' is saved. Press Listen to hear it, or sing it again.'))}
 /* ---------- best take ---------- */
 const TC=['#36b98a','#3fa9dc','#a3c03c','#dda23a','#b18ce8','#e67da3'];
@@ -627,7 +627,7 @@ $('btf').onclick=()=>{stop();comp.lines=findLines();saveComp();best();size();say
 const mic_lat=()=>mic?mic.lat:.01;
 /* ---------- screen ---------- */
 function ui(){const b=mode!=='idle';hush();document.body.classList.toggle('rec',mode==='rec');$('rec').lastElementChild.textContent=mode==='rec'?'Stop':mode==='count'?'Cancel':'Record';$('rec').classList.toggle('on',b&&mode!=='play');$('rec').disabled=false;$('play').lastElementChild.textContent=mode==='play'?'Stop':'Play';$('play').classList.toggle('on',mode==='play');$('play').disabled=mode==='rec'||mode==='count';
- for(const i of['home','add','nomus','chg','micb','dev','save','mcb','mcg'])$(i).disabled=mode==='rec'||mode==='count'||(i==='save'&&saving);document.querySelectorAll('#takes button,#takes input,#glist button,#bt button,#btb').forEach(e=>e.disabled=mode==='rec'||mode==='count')}
+ for(const i of['home','add','nomus','chg','micb','dev','save','mcb','mcg'])$(i).disabled=mode==='rec'||mode==='count'||(i==='save'&&saving);document.querySelectorAll('#takes button,#takes input,#glist button,#bt button,#btb,#prv').forEach(e=>e.disabled=mode==='rec'||mode==='count')}
 const el=(t,p,...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
 const again=()=>{if(mode==='play'){const p=pos(),o=solo,m=mark;stop();solo=o;cursor=p;play(!!o).then(()=>{mark=m})}};
 /* hear one recording from any part of it */
@@ -993,8 +993,15 @@ cv.onkeydown=e=>{const d={ArrowLeft:-2,ArrowRight:2}[e.key];if(d){e.preventDefau
 addEventListener('keydown',e=>{if($('mc').open||/INPUT|TEXTAREA|SELECT|BUTTON|SUMMARY/.test(e.target.tagName)||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;if(e.code==='Space'){e.preventDefault();mode==='rec'||mode==='count'?stop():play()}if(e.key.toLowerCase()==='r')record()});
 let dt;addEventListener('dragover',e=>{e.preventDefault();document.body.classList.add('drop');clearTimeout(dt);dt=setTimeout(()=>document.body.classList.remove('drop'),250)});addEventListener('drop',e=>{e.preventDefault();document.body.classList.remove('drop');const u=e.dataTransfer.getData('text/uri-list')||e.dataTransfer.getData('text/plain');if(OWN&&isYt(u))return ytTake(u.split('\n')[0]);const f=e.dataTransfer.files[0];if(f&&mode!=='rec'&&mode!=='count')load(f)});
 document.fonts?.ready.then(size);const ro=new ResizeObserver(size);ro.observe(cv);
+/* every visit starts clean: earlier recordings stay stored and come back only when asked for */
+let oldK=[];
+$('prv').onclick=async()=>{if(mode!=='idle')stop();const b=$('prv'),ks=oldK,got=[];if(!ks.length)return;oldK=[];b.hidden=true;say('Bringing back your earlier recordings.');
+ try{for(const k of ks){const t=await tx('readonly',s=>s.get(k));if(t?.pcm)got.push(prep(t))}if(!takes.length)Object.assign(comp,await tx('readonly',s=>s.get('comp')))}catch{oldK=ks;b.hidden=false;return say('Your earlier recordings could not be opened. Please try again.',true)}
+ const spans=t=>t.ed.map(c=>[at(t)+c.d+c.a,at(t)+c.d+c.b]),used=takes.filter(t=>t.on&&!t.gone).flatMap(spans),names=new Set(takes.map(t=>t.name));
+ for(const t of got.sort((x,y)=>y.id-x.id)){if(t.on&&!t.gone){const p=spans(t);if(p.some(([x,y])=>used.some(([u,v])=>x<v-.05&&y>u+.05)))t.on=false;else used.push(...p)}const n=t.name;for(let i=1;names.has(t.name);i++)t.name=n.slice(0,46)+' earlier'+(i>1?' '+i:'');names.add(t.name)}
+ takes=[...got.reverse(),...takes];hist=[];fut=[];sel=null;list();size();say(got.some(t=>!t.gone)?'Your earlier recordings are back.':'Look under Removed recordings to find them.')};
 show();list();draw();
-(async()=>{let m;try{const ks=await tx('readonly',s=>s.getAllKeys());for(const k of ks)if(String(k).startsWith('take:'))takes.push(prep(await tx('readonly',s=>s.get(k))));Object.assign(comp,await tx('readonly',s=>s.get('comp')));m=await tx('readonly',s=>s.get('music'))}catch{}
+(async()=>{let m;try{const ks=await tx('readonly',s=>s.getAllKeys());oldK=ks.filter(k=>String(k).startsWith('take:'));$('prv').hidden=!oldK.length;m=await tx('readonly',s=>s.get('music'))}catch{}
  list();if(picked)return;if(m?.none)setMusic(null);else if(m?.blob){try{const b=await new OfflineAudioContext(2,1,48000).decodeAudioData(await m.blob.arrayBuffer());if(!picked){setMusic(b,m.name);frames(m.blob)}}catch{if(picked)return;setMusic(null);say('Your music file could not be reopened. Please add it again.',true)}}else setMusic(null)})();
 welcome();
 }
