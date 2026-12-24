@@ -10,12 +10,16 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 
 - **Find a karaoke track.** Type a song name, or paste a YouTube link. The lyrics video plays right on the page. You can also use a music file from your computer.
 - **Hear yourself with studio effects.** Twelve voice sounds: Studio, Natural, Warm, Bright, Pop, Film, Ghazal, Bhajan, Stage, Echo, Dreamy and Radio, with knobs for reverb, echo, clarity and pitch fix, and a boost button when you need more volume. Switch between them while your recording plays.
+- **Practise with a tanpura.** Two tanpuras for any Sa, with a choice of first string (Pa, Ma or Ni), speed and fine tuning. Practise Bhupali, Durga, Yaman, Kafi or Bhairav, and see at once when a swara is outside the raag.
+- **Learn the swaras.** Hear a swara, sing it and hold it. The lesson listens to you, tells you to go higher, lower or steadier, helps more when a swara is hard, and comes back to it at the end.
+- **Find your Sa.** Sing your lowest and highest easy notes, and the app suggests a Sa. You can try others, keep your own or set it yourself.
+- **Sing from the Muzic Library** with words that move on the screen, then **make a vertical video to share** with your face, your voice and the lyrics. The video is made on your own device.
 - **Feels alive.** Smooth animations and soft button sounds tuned to your Sa. The sounds are always silent while you record or listen, and you can turn them off.
 - **See when you are ready.** Each section has an icon that lights up when your song, your microphone and your recording are ready.
 - **See your sur on the Swara Wheel.** The twelve swaras sit in a circle, with komal and tivra marked. The one you sing lights up green when you are in tune and amber when you are a little off. Press **Sing my Sa** to set your own Sa, or pick it from C to B. You can also switch to a line view.
 - **Hear any swara.** When nothing is playing, press a swara on the wheel to hear its note.
 - **Get a result after each take:** how much was in tune, your longest note and your best swara.
-- **Or see yourself.** Switch to your camera and sing beside the lyrics. It is only a mirror, and it is never recorded. Press **Looks** for Glow, Bright, Golden, Film, Stage, Mono or **Beauty**, which softens skin while keeping its texture and has a strength slider. It does not reshape your face or lighten your skin.
+- **Or see yourself.** Switch to your camera and sing beside the lyrics. It is a mirror. It is saved on your device only when you record a Muzic Library song with **Filming on**. Press **Looks** for Glow, Bright, Golden, Film, Stage, Mono or **Beauty**, which softens skin while keeping its texture and has a strength slider. It does not reshape your face or lighten your skin.
 - **Remove room noise** such as a fan, AC or hiss with one switch.
 - **Check your mic** and get advice in plain words.
 - **Record takes** and keep the best one, or combine the best lines from several.
@@ -34,7 +38,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 
 ## Good to know
 
-- **Private:** your recordings and music stay in your own browser and are not uploaded. Signing in shares your name, email and profile picture link, and you can delete your account at any time. The camera picture is not saved or sent anywhere, and the Beauty look finds your face on your own device.
+- **Private:** your recordings and music stay in your own browser and are not uploaded. Signing in shares your name, email and profile picture link, and you can delete your account at any time. The camera picture is never sent anywhere, and is saved in your browser only when Filming is on, and the Beauty look finds your face on your own device.
 - **YouTube music cannot be saved,** so those songs save your voice only. To save voice and music together, sing with a music file from your computer. Some video owners do not allow playback outside YouTube.
 - **The Swara Wheel and the result** show if you are exactly on a swara. It cannot tell if it is the right swara for the song.
 - **No delay in your headphones:** if your audio interface has Direct Monitor, turn it on and tick that option under **More sound controls**.
@@ -42,6 +46,8 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - The app opens with an empty timeline each time. Your earlier recordings stay in browser storage, and **Bring back earlier recordings** loads them again. Save your song before you clear your browser data.
 - The first time you choose **Beauty**, it loads about 8 MB.
 - If the sound crackles, turn off **Fastest headphones sound**.
+
+- **The raags** show the common aaroh and avroh. Learn the finer movements from a teacher.
 
 ## Terms and privacy
 
@@ -60,5 +66,7 @@ Then open `http://localhost:8765`.
 ## Licence
 
 The app's own code is under the [MIT](LICENSE) licence. MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The Beauty look uses [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google to find the face, under the Apache 2.0 licence. In our copy, usage reporting to Google is switched off and one file is compressed. The licence texts are in the `lib`, `fonts` and `face` folders.
+
+The tanpura strings are by [luckylittleraven](https://freesound.org/people/luckylittleraven/) and the harmonium is by [donyaquick](https://freesound.org/s/330410/), both free to use (CC0) on Freesound. The music and the singer's voice in the library song "Tere Charanon Mein" were made with AI music tools. Its song files are not covered by the MIT licence.
 
 If you find it useful, a star helps other people find it.
