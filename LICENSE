@@ -19,8 +19,12 @@ those parts on their own:
   - MP3 export: lamejs, based on LAME (LGPL 3.0) - in the lib folder.
   - Fonts: Figtree and Mukta (SIL Open Font License) - in the fonts folder.
   - Face finding: MediaPipe by Google (Apache 2.0) - in the face folder.
-  - Tanpura and harmonium recordings from Freesound (CC0).
-The song files in the songs folder are not free to use.
+  - Tanpura, tabla and songs/harmonium.mp3: recordings from Freesound (CC0).
+  - songs/harmonium-indian.mp3: made from "Harmonium ascend-descend" by
+    sankalp, played by Tapan Bhattacharya (CC BY 4.0),
+    https://freesound.org/people/sankalp/sounds/152804/ - cut into notes,
+    made longer, some notes changed in pitch.
+The teacher's voice and the song files in the songs folder are not free to use.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
 SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
