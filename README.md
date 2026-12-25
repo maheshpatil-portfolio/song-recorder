@@ -17,6 +17,10 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **A teacher who speaks.** Short Hindi guidance before you sing and after a mistake. It is Mahesh's own voice, made with AI, and you can turn it off.
 - **Learn at your own pace.** Pause, start again or change the speed of a lesson. Stars, your best swara and the one to work on show how you did.
 - **Practise with a real harmonium and tabla.** Play the harmonium yourself on its own keyboard, or on your own music keyboard: connect it by USB, press **MIDI** and allow it. One key can also set your Sa. This works in Chrome or Edge on a computer. The tabla plays Teentaal, Keherwa or Dadra at the speed you choose.
+- **Learn keyboard.** Notes fall towards the keys and the song waits until you press the right one. Then use **Play along** with chords and tabla to check your timing.
+- **Make your own key lesson.** Play a line on the keys, or press **Sing a line** and hum it. The app turns it into notes that you can fix, hear and save. Lessons stay in your own browser.
+- **My own tune.** Play a tune, hear the harmonium repeat it, and sing it back.
+- **Record your keyboard** as the music, then sing over it and save both together.
 
 ### Sing
 
@@ -77,7 +81,7 @@ Then open `http://localhost:8765`.
 
 ## Licence
 
-The app's own code is © 2026 Mahesh Patil — all rights reserved. It is shared so you can see it and run it on your own computer, but please do not copy, reuse or re-host it. See [LICENSE](LICENSE). MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The Beauty look uses [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google to find the face, under the Apache 2.0 licence. In our copy, usage reporting to Google is switched off and one file is compressed. The licence texts are in the `lib`, `fonts` and `face` folders.
+The app's own code is © 2026 Mahesh Patil — all rights reserved. This covers the code, design, lesson texts and teacher's voice. It is shared so you can see it and run it on your own computer. Without written permission you may not copy, reuse, sell or re-host it, or use it to train AI. See [LICENSE](LICENSE). MP3 export uses [lamejs](https://github.com/zhuker/lamejs), based on [LAME](https://lame.sourceforge.net), under the LGPL 3.0 licence. The fonts, Figtree and Mukta, are under the SIL Open Font License. The Beauty look uses [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google to find the face, under the Apache 2.0 licence. In our copy, usage reporting to Google is switched off and one file is compressed. The licence texts are in the `lib`, `fonts` and `face` folders.
 
 **Sounds.** The harmonium is ["Harmonium ascend-descend"](https://freesound.org/people/sankalp/sounds/152804/), played by Tapan Bhattacharya and shared by sankalp on Freesound, under the [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/). We cut it into single notes, made them longer and changed the pitch of some. The tanpura strings are by [luckylittleraven](https://freesound.org/people/luckylittleraven/), the tabla is by [mmiron](https://freesound.org/people/mmiron/) and an earlier harmonium is by [donyaquick](https://freesound.org/s/330410/), all free to use (CC0) on Freesound. The teacher's voice (`songs/teacher.mp3`) is Mahesh Patil's, made with ElevenLabs, and is not free to use. The music and the singer's voice in the earlier library song "Tere Charanon Mein" were made with AI music tools. Its song files are not free to use either.
 

@@ -9,9 +9,16 @@ You MAY:
   - open issues and suggest changes.
 
 You MAY NOT, without the written permission of Mahesh Patil:
-  - copy, reuse or publish this code, in whole or in part;
+  - copy, reuse, sell or publish this code, in whole or in part;
   - host your own copy of this app or a changed version of it;
+  - copy the app's design, screens, icons, lesson texts or teacher's voice;
+  - use the code, design, lessons or voice to train an AI system, or to clone
+    the voice;
+  - use the names CurioNova or CurioNova Muzic for your own app or service;
   - remove or change this notice.
+
+GitHub's own terms let GitHub users view and fork a public repository on
+GitHub. That gives no other right to use this work.
 
 THIRD-PARTY PARTS keep their own licences and are not covered by the
 "all rights reserved" above. You must follow those licences if you use
