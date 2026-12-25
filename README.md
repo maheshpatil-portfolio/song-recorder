@@ -37,6 +37,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **Sing one part again.** Drag across the song to choose a part and press **Record this part**. The music starts 3 seconds early and recording stops by itself. The rest of your singing stays.
 - **Edit on the timeline.** Press it to play from any spot. Split, trim, move, delete, or make a piece louder or softer, with undo and zoom. Your original recordings are never cut.
 - **Listen to any part.** Press anywhere on a recording's wave to hear your voice with the video from that moment.
+- **Finish your song** at a small mix desk: two needle meters, one slider to balance voice and music, and **Before / After** to compare your plain voice with the studio sound at the same loudness.
 - **Save** as MP3 or WAV: your voice with effects, your plain voice, or your voice mixed with your own music file.
 
 ## How to use it
@@ -45,7 +46,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 2. **Choose your song.** Type a name and press **Find karaoke**, or paste a YouTube link.
 3. **Set your voice.** Turn on **Microphone**, allow access, then turn on **Hear myself**.
 4. Press **Record** and sing. Press **Stop** when you finish.
-5. **Listen and save** your song at the bottom of the page.
+5. **Finish your song** at the bottom of the page: listen, balance and save.
 
 ## Good to know
 
