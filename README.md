@@ -8,14 +8,15 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 
 ## What it does
 
-**Sing** and **Learn** are two separate places, with one switch at the top.
+**Sing**, **Learn** and **Practice** are three separate places, with one switch at the top. The home page takes you to each one, and a Continue card brings you back to where you stopped.
 
 ### Learn
 
 - **Foundation, eight lessons.** Find your Sa, hold it, Sa and Pa, five steps, all seven swaras, alankar, singing with taal, and your first raag, Bhupali. Hear it, sing it, and the app tells you what to change. Your progress is kept.
 - **Beginner 1, eighteen more lessons.** Alankars, clapping Dadra and Teentaal, komal Ga and komal Ni, the raags Bhupali, Durga, Khamaj, Des, Kafi, Bhimpalasi and Bageshri, a name-the-raag ear test, and a five-part level test.
 - **A teacher who speaks.** Short Hindi guidance before you sing and after a mistake. It is Mahesh's own voice, made with AI, and you can turn it off.
-- **Practise with a real harmonium and tabla.** The tabla plays Teentaal, Keherwa or Dadra at the speed you choose.
+- **Learn at your own pace.** Pause, start again or change the speed of a lesson. Stars, your best swara and the one to work on show how you did.
+- **Practise with a real harmonium and tabla.** Play the harmonium yourself on its own keyboard. The tabla plays Teentaal, Keherwa or Dadra at the speed you choose.
 
 ### Sing
 
@@ -31,7 +32,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **Get a result after each take:** how much was in tune, your longest note and your best swara.
 - **Or see yourself.** Switch to your camera and sing beside the lyrics. It is a mirror. Press **Looks** for Glow, Bright, Golden, Film, Stage, Mono or **Beauty**, which softens skin while keeping its texture and has a strength slider. It does not reshape your face or lighten your skin.
 - **Remove room noise** such as a fan, AC or hiss with one switch.
-- **Check your mic** and get advice in plain words.
+- **Check your mic** and get advice in plain words. On bigger screens, a live voice level shows when you are too loud.
 - **Record takes** and keep the best one, or combine the best lines from several.
 - **Sing one part again.** Drag across the song to choose a part and press **Record this part**. The music starts 3 seconds early and recording stops by itself. The rest of your singing stays.
 - **Edit on the timeline.** Press it to play from any spot. Split, trim, move, delete, or make a piece louder or softer, with undo and zoom. Your original recordings are never cut.
