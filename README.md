@@ -16,11 +16,11 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **Beginner 1, eighteen more lessons.** Alankars, clapping Dadra and Teentaal, komal Ga and komal Ni, the raags Bhupali, Durga, Khamaj, Des, Kafi, Bhimpalasi and Bageshri, a name-the-raag ear test, and a five-part level test.
 - **A teacher who speaks.** Short Hindi guidance before you sing and after a mistake. It is Mahesh's own voice, made with AI, and you can turn it off.
 - **Learn at your own pace.** Pause, start again or change the speed of a lesson. Stars, your best swara and the one to work on show how you did.
-- **Practise with a real harmonium and tabla.** Play the harmonium yourself on its own keyboard. The tabla plays Teentaal, Keherwa or Dadra at the speed you choose.
+- **Practise with a real harmonium and tabla.** Play the harmonium yourself on its own keyboard, or on your own music keyboard: connect it by USB, press **MIDI** and allow it. One key can also set your Sa. This works in Chrome or Edge on a computer. The tabla plays Teentaal, Keherwa or Dadra at the speed you choose.
 
 ### Sing
 
-- **Find a karaoke track.** Type a song name, or paste a YouTube link. The lyrics video plays right on the page. You can also use a music file from your computer.
+- **Find a karaoke track.** Type a song name, or paste a YouTube link. The lyrics video plays right on the page, and your recent songs are one press away. You can also use a music file from your computer.
 - **Hear yourself with studio effects.** Twelve voice sounds: Studio, Natural, Warm, Bright, Pop, Film, Ghazal, Bhajan, Stage, Echo, Dreamy and Radio, with knobs for reverb, echo, clarity and pitch fix, and a boost button when you need more volume. Switch between them while your recording plays.
 - **Practise with a tanpura.** Two tanpuras for any Sa, with a choice of first string (Pa, Ma or Ni), speed and fine tuning. Practise Bhupali, Durga, Yaman, Kafi or Bhairav, and see at once when a swara is outside the raag.
 - **Learn the swaras.** Hear a swara, sing it and hold it. The lesson listens to you, tells you to go higher, lower or steadier, helps more when a swara is hard, and comes back to it at the end.
@@ -32,7 +32,7 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 - **Get a result after each take:** how much was in tune, your longest note and your best swara.
 - **Or see yourself.** Switch to your camera and sing beside the lyrics. It is a mirror. Press **Looks** for Glow, Bright, Golden, Film, Stage, Mono or **Beauty**, which softens skin while keeping its texture and has a strength slider. It does not reshape your face or lighten your skin.
 - **Remove room noise** such as a fan, AC or hiss with one switch.
-- **Check your mic** and get advice in plain words. On bigger screens, a live voice level shows when you are too loud.
+- **Check your mic** and get advice in plain words, with a clap test for room echo. On bigger screens, a live voice level shows when you are too loud.
 - **Record takes** and keep the best one, or combine the best lines from several.
 - **Sing one part again.** Drag across the song to choose a part and press **Record this part**. The music starts 3 seconds early and recording stops by itself. The rest of your singing stays.
 - **Edit on the timeline.** Press it to play from any spot. Split, trim, move, delete, or make a piece louder or softer, with undo and zoom. Your original recordings are never cut.
