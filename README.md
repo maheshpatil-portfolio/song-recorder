@@ -47,10 +47,12 @@ Sing karaoke, hear your voice with studio effects, record it and save it, all in
 ## How to use it
 
 1. Open the page in Chrome on a computer and put on headphones. Wired is best, because Bluetooth adds delay.
-2. **Choose your song.** Type a name and press **Find karaoke**, or paste a YouTube link.
+2. **Choose a song to sing.** Type a name and press **Find karaoke**, or paste a YouTube link.
 3. **Set your voice.** Turn on **Microphone**, allow access, then turn on **Hear myself**.
 4. Press **Record** and sing. Press **Stop** when you finish.
 5. **Finish your song** at the bottom of the page: listen, balance and save.
+
+On a phone, the app shows one step at a time: choose a song, sing, then save. **Voice sound**, **Mic and mix** and the three dots open the other controls.
 
 ## Good to know
 
