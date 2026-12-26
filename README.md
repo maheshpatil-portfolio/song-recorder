@@ -2,7 +2,7 @@
 
 Sing karaoke, hear your voice with studio effects, record it and save it, all in the browser. Free, with nothing to install. You sign in with your Google account.
 
-### ▶ [Try it now](https://muzic.maheshpatil.com/)
+### ▶ [Try it now](https://muzic.curionovaworld.com/)
 
 ![CurioNova Muzic screenshot](screenshot.jpg)
 
@@ -69,7 +69,7 @@ On a phone, the app shows one step at a time: choose a song, sing, then save. **
 
 ## Terms and privacy
 
-Please read the [terms of use](https://muzic.maheshpatil.com/terms.html) and the [privacy policy](https://muzic.maheshpatil.com/privacy.html). Use only music you have the right to use, and check a track's licence before you post a song in public. YouTube videos follow the [YouTube Terms of Service](https://www.youtube.com/t/terms).
+Please read the [terms of use](https://muzic.curionovaworld.com/terms.html) and the [privacy policy](https://muzic.curionovaworld.com/privacy.html). Use only music you have the right to use, and check a track's licence before you post a song in public. YouTube videos follow the [YouTube Terms of Service](https://www.youtube.com/t/terms).
 
 ## How it is built
 
