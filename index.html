@@ -411,6 +411,10 @@ body.locked #lock{display:grid;grid-template-rows:1fr minmax(70px,19vh)}
 @media(min-width:641px) and (max-width:1279px){#view:has(#path):not(:has(#ly:not([hidden]))):is(#c1.learn #view){grid-template-rows:auto!important;height:auto!important}#c1.learn #view>:not([hidden]){height:calc(430*var(--u))!important;max-height:none!important}}
 @media(max-width:640px){#path{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}#stage:has(#path):not(:has(#pr:not([hidden]))):not(:has(#ly:not([hidden]))){height:auto}#c1.learn #st0{padding:calc(14*var(--u)) calc(12*var(--u))}#pr.les #prk{display:block}#pr.les #prh{flex-wrap:wrap}}
 .i-home{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11l8-7 8 7M6 9.500V20h12V9.500'/%3E%3C/svg%3E")}.i-book{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14'/%3E%3C/svg%3E")}.i-keys{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5h16v14H4zM9.300 5v14M14.700 5v14M8 5v7.500h2.600V5M13.400 5v7.500H16V5'/%3E%3C/svg%3E")}.i-head{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 15v-3a8 8 0 0 1 16 0v3M4 14h3v6H5.500A1.500 1.500 0 0 1 4 18.500zM20 14h-3v6h1.500a1.500 1.500 0 0 0 1.500-1.500z'/%3E%3C/svg%3E")}.i-pause{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.500 5v14M15.500 5v14'/%3E%3C/svg%3E")}.i-drum{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 8c0-1.700 3.600-3 8-3s8 1.300 8 3-3.600 3-8 3-8-1.300-8-3zM4 8l2 9c.5 1.500 3 2.500 6 2.500s5.500-1 6-2.500l2-9'/%3E%3C/svg%3E")}.i-go{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E")}
+/* ---- paused by the phone ---- */
+#pz{width:min(calc(380*var(--u)),calc(100vw - 48px));text-align:center;justify-items:center;padding:calc(30*var(--u)) calc(26*var(--u)) calc(26*var(--u))}#pz[open]{gap:calc(10*var(--u))}
+#pz svg{width:calc(38*var(--u));height:calc(38*var(--u));fill:none;stroke:#7fb0ff;stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 9px #4c8dff99)}
+#pz h2{font-size:calc(22*var(--u));font-weight:600}#pz p{color:var(--soft);font-size:calc(17*var(--u));text-wrap:balance}#pz button{margin-top:calc(10*var(--u));padding-inline:calc(26*var(--u))}
 /* ---- home ---- */
 #hs{max-width:calc(1080*var(--u));margin:0 auto;padding:calc(54*var(--u)) calc(26*var(--u)) calc(40*var(--u));display:grid;gap:calc(20*var(--u));min-height:calc(100vh - 190*var(--u));align-content:center}
 #hs .n{display:none;font-weight:700;font-size:20px}#hs .n span{color:#7db0ff}
@@ -469,6 +473,7 @@ body.bare.calm .arr{height:0;overflow:hidden;visibility:hidden}@media(max-width:
 #pr.tab:not(.les) #prc,#pr.tab:not(.les) #prn,#pr.tab:not(.les) #prg{display:none}#pbs i{font-size:0;font-style:normal}
 #pr.tab:not(.les) #pbs:not([hidden]){display:grid;grid-template-columns:repeat(var(--c,8),minmax(0,1fr));gap:calc(9*var(--u));height:auto;width:100%;max-width:calc(610*var(--u));margin:0 auto}#pr.tab:not(.les) #pbs>b,#pr.tab:not(.les) #pbs>small{display:none}
 #pr.tab:not(.les) #pbs i{margin:0;width:auto;height:calc(62*var(--u));display:grid;place-items:center;border-radius:calc(12*var(--u));background:#1d1e26;box-shadow:inset 0 0 0 1px #ffffff17;font:600 calc(18*var(--u))/1 Figtree,"CN Marks","Figtree Fallback",sans-serif;color:var(--ink)}#pr.tab:not(.les) #pbs i.s{background:#22345c;box-shadow:inset 0 0 0 1px #5f9bff;color:#dce8ff}#pr.tab:not(.les) #pbs i.k{box-shadow:inset 0 0 0 1.5px #7a7d8a;color:var(--soft)}#pr.tab:not(.les) #pbs i.now{background:#ffc766;color:#2b1c00}#pr.tab:not(.les) #pbs i.s.now{background:#5f9bff;color:#fff}
+@media(max-width:640px){#pr.tab:not(.les) #pbs:not([hidden]){grid-template-columns:repeat(calc(var(--c,8)/2),minmax(0,1fr));gap:calc(8*var(--u));max-width:calc(400*var(--u))}#pr.tab:not(.les) #pbs i{height:calc(42*var(--u));font-size:calc(17*var(--u));letter-spacing:.01em}}
 /* ---- knobs: turned metal with a ring of small lights; the lights and the pointer glow, and breathe with the voice ---- */
 #c2 .dial{--k1:#5aa2ff;--k2:#a9d0ff;width:calc(74*var(--u));height:calc(74*var(--u));background:radial-gradient(closest-side,color-mix(in srgb,var(--k1) calc(var(--v,0)*42%),transparent) 55%,transparent)}#c2 .kn input{width:calc(74*var(--u));height:calc(74*var(--u))}
 #c2 .dial s,#c2 .dial u,#c2 .dial u::before{position:absolute;inset:0;border-radius:50%;pointer-events:none;text-decoration:none}
@@ -792,6 +797,7 @@ body.rz #hs{display:none}body.rz #msg{visibility:hidden}body:not(.home) #rz{disp
 @media(max-width:1180px){#pvxh{display:none}#pvxu .d{display:none}#pvxu .m{display:inline}.psc{display:block}.psc svg{margin-bottom:6px}}
 @media(max-width:640px){#pvxr{align-items:flex-start;padding:6px 8px 0;gap:6px}.arr .pseg button{height:29px;padding:0 11px}#pvxt{gap:4px}.arr #pvxt button{height:35px;padding:0 9px}.pnt{position:absolute;left:8px;right:104px;bottom:8px;margin:0}.pnt input{flex:1;width:0;height:26px}.pnt input::-webkit-slider-thumb{width:17px;height:17px}.arr #pvxs{position:absolute;right:8px;bottom:7px;width:86px}#pvxo>b{font-size:12.5px;padding:10px 0 0 9px}.psc{padding:8px 34px 0 8px;font-size:11.5px}.psc strong{font-size:12.5px}#pvxl{width:36px;top:0}}
 </style></head><body class="locked">
+<dialog id="pz" aria-labelledby="pzh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><h2 id="pzh">Paused</h2><p id="pzt" role="status"></p><button id="pzb" type="button" class="lit">Press to continue</button></dialog>
 <div id="lock" class="wait"><canvas id="lw" aria-hidden="true"></canvas><div id="lk0" role="main"><b class="n"><img class="cnl" src="art/logo-mark.svg" alt="" width="72" height="72">CurioNova <span>Muzic</span></b><p id="lo" role="status">Opening your studio</p>
 <h2>Your singing studio, in your browser</h2><p>Sing with karaoke, hear your voice with studio effects and save your song.</p>
 <button id="li"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg><span>Continue with Google</span></button><p id="le" role="alert"></p>
@@ -1069,7 +1075,7 @@ function voiceChain(c,out,live,gv=VG,R0){ /* full chain for playback and export,
   if(live&&c1.port){c1.port.postMessage(e);mk.gain.value=1}else if(live){cs(c1,e,-24,3.2);mk.gain.value=e?.62:.9}else{cs(hi,S.dees,-27,3);hg.gain.value=S.dees?HG:1;cs(c1,e,-16,4);cs(c2,e,-28,2);mk.gain.value=e?MK:.9}
   vol.gain.value=gv()*(y.g||1);rs.gain.value=(S.rev/100)**1.4*REV;es.gain.value=S.echo/100*.85};set();
  return{in:hp,line:ln.gain,set,off(){dry.disconnect();for(const o of os){try{o.stop?.()}catch{}o.disconnect()}dg.disconnect();vol.disconnect();rh.disconnect();dk.disconnect();cv.disconnect();lp.disconnect();dl.disconnect();es.disconnect()}}}
-async function audio(){if(!ctx||ctx.state==='closed'){const A=window.AudioContext||window.webkitAudioContext;ctx=new A({...(RATE?{sampleRate:RATE}:{}),latencyHint:S.fast?0:'interactive'})}if(ctx.state!=='running')await ctx.resume();return ctx}
+async function audio(){if(!ctx||ctx.state==='closed'){const A=window.AudioContext||window.webkitAudioContext;ctx=new A({...(RATE?{sampleRate:RATE}:{}),latencyHint:S.fast?0:'interactive'});ctx.onstatechange=heard}if(ctx.state!=='running')await ctx.resume();return ctx}
 function setMusic(buf,name,md0='sing'){stop();ytOff();vbad=null;vshow2();film=null;part=null;sel=null;z=1;v0=0;music=buf&&{buf,name,dur:buf.duration,pk:peaks(buf.getChannelData(0),buf.sampleRate)};if(buf)modeUi(md0);cursor=0;$('mlab').title='';$('mlab').textContent=buf?name:'No song chosen';$('nomus').hidden=!buf;size()}
 async function load(f,lib){picked=true;say('Reading '+f.name+'…');try{const c=new OfflineAudioContext(2,1,48000),b=await c.decodeAudioData(await f.arrayBuffer());setMusic(b,f.name);if(lib)music.lib=lib;frames(f);put('music',{name:f.name,blob:f,lib:lib?.id});S.last={k:'file',t:f.name};keep();chg=false;songbar();say('Music is ready. Press Record when you are.')}catch{say('That file could not be opened as music. Try an MP3, WAV or M4A file.',true)}}
 /* ---------- microphone ---------- */
@@ -1995,7 +2001,7 @@ function prUi(){lkGuard();if(MY.rec&&(stg!==2||!music?.prac||tool!=='har'||GL||F
  /* with the camera open the wheel rests, so listen here */
  let m=vget;if(vshow!=='voice'){if(now-prP[0]>40){prP[0]=now;let q=0;if(mic?.pa){mic.pa.getFloatTimeDomainData(pbuf);const f=pitch(pbuf,ctx.sampleRate);if(f)q=69+12*Math.log2(f/440)-ftc()}prP[2]=q&&prP[1]&&Math.abs(q-prP[1])<1.5?q:0;prP[1]=q}m=prP[2]}
  if(FS)return fsRun(m,now);if(GL)return glRun(m,now);const go=mode==='play'||mode==='rec',x=RAAG[music.prac],n=go&&m?deg(Math.round(m)):-1,e=m-Math.round(m),ok=Math.abs(e)<=.25;if(n!==prHold[0])prHold=[n,now];const key=n+(ok?'g':'a');if(key!==prNow){prNow=key;for(const b of document.querySelectorAll('#prn button,#hkb button')){const h=+b.dataset.k===n;b.classList.toggle('now',h);b.classList.toggle('off',h&&!ok)}}
- if(MY.rec)prMsg(MY.t||'Play your tune now. Pause between lines, then press Done.');else if(!go)prMsg(on().length?'Press Listen below to hear yourself.':tool==='har'?'Press a key to play. Press Play for the tanpura.':tool==='tab'?'Press Play and clap with the beat.':'Press Play, close your eyes and sing Sa.');else if(!mic)prMsg('Turn on your microphone to see your sur.');else if(n<0){if(now-prHold[1]>900)prMsg('Sing with the tanpura.')}else if(now-prHold[1]>220){const nm=(KT[n]?KT[n]+' ':'')+SW[n];x.set&&!x.set.has(n)?prMsg(nm+' is not in '+x.n+'.','v'):ok?prMsg(nm+', in tune','g'):prMsg(nm+(e<0?', a little low':', a little high'),'a')}}
+ if(MY.rec)prMsg(MY.t||'Play your tune now. Pause between lines, then press Done.');else if(!go)prMsg(on().length?'Press Listen below to hear yourself.':tool==='har'?'Press a key to play. Press Play for the tanpura.':tool==='tab'?'Press Play and clap with the beat.':'Press Play, close your eyes and sing Sa.');else if(!mic)prMsg('Turn on your microphone to see your sur.');else if(n<0){if(now-prHold[1]>900)prMsg(tool==='tab'?'Sing with the tabla.':'Sing with the tanpura.')}else if(now-prHold[1]>220){const nm=(KT[n]?KT[n]+' ':'')+SW[n];x.set&&!x.set.has(n)?prMsg(nm+' is not in '+x.n+'.','v'):ok?prMsg(nm+', in tune','g'):prMsg(nm+(e<0?', a little low':', a little high'),'a')}}
 function prCt(rec=mode==='rec'||mode==='count',lock=rec||on().length>0){for(const b of $('prf').querySelectorAll('button')){b.setAttribute('aria-pressed',b.textContent===S.pf);b.disabled=rec}tbCt(rec,lock);$('p2').setAttribute('aria-pressed',!!S.p2);$('p2').disabled=rec;$('pbv').textContent=S.pb;$('pcv').textContent=S.pc>0?'+'+S.pc:S.pc<0?'−'+-S.pc:'0';$('pb0').disabled=rec||S.pb<=40;$('pb1').disabled=rec||S.pb>=88;$('pc0').disabled=lock||S.pc<=-50;$('pc1').disabled=lock||S.pc>=50}
 function tbCt(rec,lock){for(const b of $('tbt').children){const v=b.dataset.t;b.setAttribute('aria-pressed',v?S.tb&&S.tt===v:!S.tb);b.disabled=rec||lock&&!!v&&v!==S.tt}$('tsv').textContent=S.tp[S.tt];$('tlv').textContent=S.tv;$('ts0').disabled=lock||S.tp[S.tt]<=40;$('ts1').disabled=lock||S.tp[S.tt]>=240;$('tl0').disabled=S.tv<=10;$('tl1').disabled=S.tv>=100;$('tabt').classList.toggle('on',S.tb)}
 $('tbt').append(...[['','Off'],...Object.entries(TAAL).map(([k,t])=>[k,t.n])].map(([k,t])=>{const b=el('button',{type:'button',textContent:t,onclick(){if(k)S.tt=k;S.tb=!!k;keep();prCt()}});b.dataset.t=k;return b}));
@@ -2399,10 +2405,11 @@ async function signIn(){if(!au)return location.reload();$('le').textContent='';l
  try{const p=new FA.GoogleAuthProvider;p.setCustomParameters({prompt:'select_account'});const u=(await(gReady()?FA.signInWithCredential(au,await gCred()):FA.signInWithPopup(au,p))).user;S.agreed=TERMS;keep();if(!who)enter(u)}
  catch(e){lshow(LERR[e.code]??'Sign-in did not work. Please try again.')}}
 $('li').onclick=signIn;
+let gone0=0;
 async function authStart(){lset(true);gLoad();
  const slow=setTimeout(()=>{if(!au&&!who){lshow('Google sign-in could not load. Check your internet, then try again.');lbtn('Try again')}},12000);
  try{const[a,m]=await Promise.all([import(FB+'firebase-app.js'),import(FB+'firebase-auth.js')]);FA=m;au=m.getAuth(a.initializeApp(CFG));clearTimeout(slow);
-  m.onAuthStateChanged(au,u=>{if(u){if(!who&&!$('li').disabled)enter(u)}else if(!who)lshow();else if(mode!=='rec'&&mode!=='count')location.reload()})}
+  m.onAuthStateChanged(au,u=>{if(u){gone0=0;if(!who&&!$('li').disabled)enter(u);else if(who)who=u}else if(!who)lshow();else gone0=performance.now()})}
  catch{clearTimeout(slow);lshow('Google sign-in could not load. Check your internet, then try again.');lbtn('Try again')}}
 for(const[m,t]of[['sing','Sing'],['learn','Learn'],['practice','Practice']]){const b=el('button',{type:'button',textContent:t,onclick(){setMode(m)}});b.dataset.m=m;$('mode').append(b)}
 function modeUi(m){if(S.mode!==m){S.mode=m;keep()}const l=m!=='sing',q=m==='practice';$('c1').classList.toggle('learn',l);$('c1').classList.toggle('prac',q);for(const b of $('mode').children)b.setAttribute('aria-pressed',b.dataset.m===m);$('s0h').textContent=q?'What would you like to practise?':l?'Learn to sing, step by step':'What are you singing today?';$('c1h').textContent=q?'Practice':l?'Learn':'Choose a song to sing';$('nomus').title=$('nomus').textContent=l?'Close practice':'Remove song';if(l)lsPath()}
@@ -2511,6 +2518,37 @@ $('hrc').onclick=async()=>{home(false);if(!live0().length){const k=['sing','lear
  $('hhp').onclick=()=>{one();$('hp').showModal()};$('hh2').onclick=()=>$('hhp').click();$('hpx').onclick=()=>$('hp').close()}
 for(const[k,[t]]of HKP.entries()){const b=el('button',{type:'button',textContent:t});b.onclick=()=>hkWith(k);$('hkl').append(b)}{const a=el('button',{type:'button',id:'my0',className:'my',title:'Play a tune on the keys, then sing it back',onclick:()=>MY.rec?myEnd():myStart()}),b=el('button',{type:'button',id:'my1',className:'my',textContent:'Sing my tune',onclick:()=>hkWith('my')});$('hkl').append(b,a);myBtn()}hkMake();
 modeUi(S.mode);
+/* ---- the app never stops by itself ---- */
+const lessonOn=()=>!!GL&&!GL.hold&&LIVE.test(GL.ph),songOn=()=>LK.on&&/^(watch|try|along)$/.test(LK.ph),
+ inUse=()=>mode!=='idle'||sounding()||!!RZ?.on||lessonOn()||!!FS||songOn()||KR.rec||saving||VM.on||!$('vyq').hidden;
+/* the phone paused the sound (a call, the lock screen): keep what was sung, then wait for a press */
+let pzGo=null;
+function heard(){if(!ctx)return;if(ctx.state==='running'){ctx.ran=true;return}if(!ctx.ran||ctx.state==='closed'||pzGo)return;
+ if(RZ){if(RZ.on)rzPause('The sound was paused. Press Continue when you are ready.');return}
+ let t='',go=null;
+ if(GL&&(GL.hold||LIVE.test(GL.ph))){if(GL.hold)return;lsHold();go=()=>lsUn()}
+ else if(songOn()){const a=LK.ph==='along',x=LK.s;lkStop();go=()=>{if(LK.on&&LK.s===x)a?lkAlong():lkLine()}}
+ else if(mode==='rec'){const n=takes.length;stop();t=takes.length>n?'Your recording up to here is saved.':'';go=()=>say(t?'Your recording is saved. Press Record to sing more.':'Press Record when you are ready.')}
+ else if(mode==='count'){stop();go=()=>say('Ready. Press the button again to start.')}
+ else if(mode==='play'){stop();go=()=>play()}
+ else if(KR.rec){krStop();return}
+ else if(FS)go=()=>{};
+ if(!go)return;pzGo=go;$('pzt').textContent='A call or the lock screen paused the sound.'+(t?' '+t:'');if(!$('pz').open)$('pz').showModal()}
+$('pz').addEventListener('close',()=>{pzGo=null});
+$('pzb').onclick=async()=>{const b=$('pzb'),go=pzGo;b.disabled=true;try{await Promise.race([ctx.resume(),new Promise(r=>setTimeout(r,2500))])}catch{}b.disabled=false;
+ if(ctx.state!=='running'){$('pzt').textContent='The sound is still busy. End the call or close other sound apps, then press again.';return}
+ $('pz').close();go?.()};
+/* the screen stays on while you sing, play or practise, and for a minute after */
+let awk0=null,wakeAsk=false,wakeT=-9e9,wakeNo=0;
+async function wakeUi(now){if(inUse())wakeT=now;const want=!document.hidden&&now-wakeT<6e4;
+ if(!want){const w=awk0;awk0=null;w?.release().catch(()=>{});return}
+ if(awk0||wakeAsk||now<wakeNo||!navigator.wakeLock)return;wakeAsk=true;
+ try{const w=awk0=await navigator.wakeLock.request('screen');w.addEventListener('release',()=>{if(awk0===w)awk0=null})}catch{wakeNo=now+2e4}finally{wakeAsk=false}}
+/* signed out while using the app: ask again only on the home page, when nothing is running */
+function askIn(now){if(!gone0||!who||now-gone0<5e3||inUse()||!document.body.classList.contains('home')||RZ||document.querySelector('dialog[open]'))return;
+ gone0=0;who=null;menu(false);closeMic();if(cam)camOff();lset(true);lshow('You were signed out. Please sign in again. Your recordings are safe on this device.')}
+const alive=()=>{const now=performance.now();wakeUi(now);askIn(now)};setInterval(alive,1000);
+document.addEventListener('visibilitychange',()=>{alive();if(!document.hidden)setTimeout(heard,300)});
 authStart();
 }
 </script></body></html>
